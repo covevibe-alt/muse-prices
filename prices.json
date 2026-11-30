@@ -1,15 +1,11 @@
 {
-  "updatedAt": "2026-11-29T22:51:37Z",
+  "updatedAt": "2026-11-30T04:07:45Z",
   "marketIndex": 1000.0,
   "rawAveragePrice": 1.79,
   "topGainers": [
     {
       "ticker": "PRTY",
       "chg24h": 1.89
-    },
-    {
-      "ticker": "ANUL",
-      "chg24h": 1.81
     },
     {
       "ticker": "JHEN",
@@ -20,18 +16,18 @@
       "chg24h": 1.3
     },
     {
-      "ticker": "SZA",
-      "chg24h": 1.28
+      "ticker": "CRTI",
+      "chg24h": 1.21
+    },
+    {
+      "ticker": "ANUL",
+      "chg24h": 1.2
     }
   ],
   "topLosers": [
     {
       "ticker": "FTNS",
       "chg24h": -2.13
-    },
-    {
-      "ticker": "CHPL",
-      "chg24h": -2.04
     },
     {
       "ticker": "ROSA",
@@ -44,13 +40,17 @@
     {
       "ticker": "MGSN",
       "chg24h": -1.85
+    },
+    {
+      "ticker": "CHPL",
+      "chg24h": -1.37
     }
   ],
   "sectorIndices": [
     {
       "sector": "Afropop",
       "avgPrice": 0.74,
-      "chg24h": -0.02,
+      "chg24h": 0.06,
       "members": [
         "TYLA",
         "REMA",
@@ -67,7 +67,7 @@
     {
       "sector": "Alt",
       "avgPrice": 2.05,
-      "chg24h": -0.4,
+      "chg24h": -0.35,
       "members": [
         "BILL",
         "LANA",
@@ -93,7 +93,7 @@
     {
       "sector": "Hip-hop",
       "avgPrice": 1.69,
-      "chg24h": -0.0,
+      "chg24h": -0.05,
       "members": [
         "DRKE",
         "TRVS",
@@ -147,7 +147,7 @@
     {
       "sector": "Latin",
       "avgPrice": 2.0,
-      "chg24h": 0.22,
+      "chg24h": 0.15,
       "members": [
         "BNNY",
         "PESO",
@@ -169,7 +169,7 @@
     {
       "sector": "Pop",
       "avgPrice": 2.66,
-      "chg24h": -0.19,
+      "chg24h": -0.15,
       "members": [
         "SABR",
         "TSWF",
@@ -201,7 +201,7 @@
     {
       "sector": "R&B",
       "avgPrice": 1.61,
-      "chg24h": 0.57,
+      "chg24h": 0.53,
       "members": [
         "WKND",
         "SZA",
@@ -231,7 +231,7 @@
       "fairPrice": 2.27,
       "price": 2.26,
       "chg24h": 0.44,
-      "volatility30d": 0.023,
+      "volatility30d": 0.022,
       "volume": 3608,
       "youtube": {
         "subscribers": 13700000,
@@ -259,7 +259,7 @@
       "fairPrice": 4.16,
       "price": 4.17,
       "chg24h": 0.0,
-      "volatility30d": 0.007,
+      "volatility30d": 0.006,
       "volume": 7759,
       "youtube": {
         "subscribers": 63500000,
@@ -286,7 +286,7 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebd258ecb0d66244e6300bcf64",
       "fairPrice": 1.44,
       "price": 1.44,
-      "chg24h": -2.04,
+      "chg24h": -1.37,
       "volatility30d": 0.052,
       "volume": 1777,
       "youtube": {
@@ -315,7 +315,7 @@
       "fairPrice": 3.14,
       "price": 3.15,
       "chg24h": -0.32,
-      "volatility30d": 0.002,
+      "volatility30d": 0.003,
       "volume": 4614,
       "youtube": {
         "subscribers": 16900000,
@@ -342,8 +342,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebeefdef74a162b2913094ad9c",
       "fairPrice": 2.15,
       "price": 2.16,
-      "chg24h": -0.92,
-      "volatility30d": 0.041,
+      "chg24h": -0.46,
+      "volatility30d": 0.042,
       "volume": 2075,
       "youtube": {
         "subscribers": 6870000,
@@ -398,8 +398,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eb68412f2d0177a9ebc265ff58",
       "fairPrice": 4.36,
       "price": 4.36,
-      "chg24h": 1.16,
-      "volatility30d": 0.07,
+      "chg24h": 0.93,
+      "volatility30d": 0.072,
       "volume": 6486,
       "youtube": {
         "subscribers": 58400000,
@@ -426,8 +426,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebd55c95ad400aed87da52daec",
       "fairPrice": 3.58,
       "price": 3.58,
-      "chg24h": 0.85,
-      "volatility30d": 0.041,
+      "chg24h": 0.56,
+      "volatility30d": 0.042,
       "volume": 6821,
       "youtube": {
         "subscribers": 59300000,
@@ -538,7 +538,7 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebe6431a229c528350779bf77e",
       "fairPrice": 2.35,
       "price": 2.35,
-      "chg24h": -0.42,
+      "chg24h": 0.0,
       "volatility30d": 0.016,
       "volume": 3235,
       "youtube": {
@@ -651,7 +651,7 @@
       "fairPrice": 5.27,
       "price": 5.28,
       "chg24h": -0.19,
-      "volatility30d": 0.002,
+      "volatility30d": 0.003,
       "volume": 5731,
       "youtube": {
         "subscribers": 44700000,
@@ -679,7 +679,7 @@
       "fairPrice": 1.67,
       "price": 1.67,
       "chg24h": -0.6,
-      "volatility30d": 0.006,
+      "volatility30d": 0.007,
       "volume": 4465,
       "youtube": {
         "subscribers": 35800000,
@@ -705,9 +705,9 @@
       "listenersSource": "calibrated-proxy",
       "image": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6",
       "fairPrice": 4.21,
-      "price": 4.22,
-      "chg24h": -0.71,
-      "volatility30d": 0.026,
+      "price": 4.21,
+      "chg24h": -0.94,
+      "volatility30d": 0.028,
       "volume": 4232,
       "youtube": {
         "subscribers": 31000000,
@@ -791,7 +791,7 @@
       "fairPrice": 1.91,
       "price": 1.9,
       "chg24h": 0.0,
-      "volatility30d": 0.008,
+      "volatility30d": 0.009,
       "volume": 3665,
       "youtube": {
         "subscribers": 17200000,
@@ -958,8 +958,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
       "fairPrice": 2.73,
       "price": 2.73,
-      "chg24h": 1.11,
-      "volatility30d": 0.051,
+      "chg24h": 0.74,
+      "volatility30d": 0.052,
       "volume": 4060,
       "youtube": {
         "subscribers": 20900000,
@@ -1043,7 +1043,7 @@
       "fairPrice": 2.56,
       "price": 2.56,
       "chg24h": 0.0,
-      "volatility30d": 0.004,
+      "volatility30d": 0.002,
       "volume": 4228,
       "youtube": {
         "subscribers": 29100000,
@@ -1155,7 +1155,7 @@
       "fairPrice": 0.9,
       "price": 0.91,
       "chg24h": -1.09,
-      "volatility30d": 0.002,
+      "volatility30d": 0.003,
       "volume": 1178,
       "youtube": {
         "subscribers": 3330000,
@@ -1211,7 +1211,7 @@
       "fairPrice": 1.67,
       "price": 1.67,
       "chg24h": 1.21,
-      "volatility30d": 0.028,
+      "volatility30d": 0.029,
       "volume": 2483,
       "youtube": {
         "subscribers": 5000000,
@@ -1238,7 +1238,7 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eb28f1e72b31e756ea3f3a51e7",
       "fairPrice": 1.71,
       "price": 1.71,
-      "chg24h": 0.59,
+      "chg24h": 0.0,
       "volatility30d": 0.026,
       "volume": 2198,
       "youtube": {
@@ -1323,7 +1323,7 @@
       "fairPrice": 0.83,
       "price": 0.82,
       "chg24h": 0.0,
-      "volatility30d": 0.002,
+      "volatility30d": 0.0,
       "volume": 2097,
       "youtube": {
         "subscribers": 7210000,
@@ -1379,7 +1379,7 @@
       "fairPrice": 1.06,
       "price": 1.06,
       "chg24h": -1.85,
-      "volatility30d": 0.004,
+      "volatility30d": 0.005,
       "volume": 2102,
       "youtube": {
         "subscribers": 7570000,
@@ -1407,7 +1407,7 @@
       "fairPrice": 1.5,
       "price": 1.5,
       "chg24h": 0.0,
-      "volatility30d": 0.011,
+      "volatility30d": 0.01,
       "volume": 3174,
       "youtube": {
         "subscribers": 8280000,
@@ -1463,7 +1463,7 @@
       "fairPrice": 1.85,
       "price": 1.85,
       "chg24h": 0.0,
-      "volatility30d": 0.016,
+      "volatility30d": 0.017,
       "volume": 1928,
       "youtube": {
         "subscribers": 3090000,
@@ -1518,8 +1518,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebfd0a9fb6c252a3ba44079acf",
       "fairPrice": 3.16,
       "price": 3.16,
-      "chg24h": 1.28,
-      "volatility30d": 0.07,
+      "chg24h": 0.96,
+      "volatility30d": 0.071,
       "volume": 3684,
       "youtube": {
         "subscribers": 6820000,
@@ -1579,10 +1579,10 @@
       "volume": 1796,
       "youtube": {
         "subscribers": 1790,
-        "views": 1024452743,
+        "views": 1024650052,
         "videos": 0
       },
-      "youtubeViews": 1024452743,
+      "youtubeViews": 1024650052,
       "youtubeSubs": 1790,
       "youtubeBoost": 0.1355,
       "chartPositions": null,
@@ -1631,7 +1631,7 @@
       "fairPrice": 1.08,
       "price": 1.08,
       "chg24h": 1.89,
-      "volatility30d": 0.005,
+      "volatility30d": 0.006,
       "volume": 2135,
       "youtube": {
         "subscribers": 2530000,
@@ -1743,7 +1743,7 @@
       "fairPrice": 1.61,
       "price": 1.6,
       "chg24h": 0.0,
-      "volatility30d": 0.014,
+      "volatility30d": 0.013,
       "volume": 2447,
       "youtube": {
         "subscribers": 2960000,
@@ -1799,14 +1799,14 @@
       "fairPrice": 1.79,
       "price": 1.79,
       "chg24h": 1.13,
-      "volatility30d": 0.012,
+      "volatility30d": 0.013,
       "volume": 3369,
       "youtube": {
         "subscribers": 9400000,
-        "views": 9424179798,
+        "views": 9427172549,
         "videos": 293
       },
-      "youtubeViews": 9424179798,
+      "youtubeViews": 9427172549,
       "youtubeSubs": 9400000,
       "youtubeBoost": 0.2578,
       "chartPositions": null,
@@ -1827,7 +1827,7 @@
       "fairPrice": 1.04,
       "price": 1.04,
       "chg24h": -1.89,
-      "volatility30d": 0.004,
+      "volatility30d": 0.005,
       "volume": 1910,
       "youtube": {
         "subscribers": 12300000,
@@ -1855,7 +1855,7 @@
       "fairPrice": 3.07,
       "price": 3.06,
       "chg24h": 0.0,
-      "volatility30d": 0.009,
+      "volatility30d": 0.008,
       "volume": 4972,
       "youtube": {
         "subscribers": 41700000,
@@ -1910,7 +1910,7 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eb6d72db3fd29576caa9cb821f",
       "fairPrice": 2.29,
       "price": 2.29,
-      "chg24h": 0.44,
+      "chg24h": 0.0,
       "volatility30d": 0.027,
       "volume": 3580,
       "youtube": {
@@ -1939,7 +1939,7 @@
       "fairPrice": 1.88,
       "price": 1.88,
       "chg24h": 0.53,
-      "volatility30d": 0.015,
+      "volatility30d": 0.016,
       "volume": 3046,
       "youtube": {
         "subscribers": 14600000,
@@ -2050,8 +2050,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eba23ceb177745632b517cb7b2",
       "fairPrice": 1.69,
       "price": 1.69,
-      "chg24h": 1.81,
-      "volatility30d": 0.014,
+      "chg24h": 1.2,
+      "volatility30d": 0.016,
       "volume": 4339,
       "youtube": {
         "subscribers": 4700,
@@ -2083,10 +2083,10 @@
       "volume": 3023,
       "youtube": {
         "subscribers": 12600,
-        "views": 1852682569,
+        "views": 1853012844,
         "videos": 0
       },
-      "youtubeViews": 1852682569,
+      "youtubeViews": 1853012844,
       "youtubeSubs": 12600,
       "youtubeBoost": 0.1471,
       "chartPositions": null,
@@ -2111,10 +2111,10 @@
       "volume": 1646,
       "youtube": {
         "subscribers": 751,
-        "views": 746611459,
+        "views": 746840999,
         "videos": 0
       },
-      "youtubeViews": 746611459,
+      "youtubeViews": 746840999,
       "youtubeSubs": 751,
       "youtubeBoost": 0.1293,
       "chartPositions": null,
@@ -2135,7 +2135,7 @@
       "fairPrice": 2.33,
       "price": 2.33,
       "chg24h": 1.3,
-      "volatility30d": 0.039,
+      "volatility30d": 0.04,
       "volume": 3353,
       "youtube": {
         "subscribers": 7290000,
@@ -2251,10 +2251,10 @@
       "volume": 1730,
       "youtube": {
         "subscribers": 4600,
-        "views": 259356700,
+        "views": 259497396,
         "videos": 0
       },
-      "youtubeViews": 259356700,
+      "youtubeViews": 259497396,
       "youtubeSubs": 4600,
       "youtubeBoost": 0.1086,
       "chartPositions": null,
@@ -2307,10 +2307,10 @@
       "volume": 2204,
       "youtube": {
         "subscribers": 25500,
-        "views": 547875471,
+        "views": 548038538,
         "videos": 0
       },
-      "youtubeViews": 547875471,
+      "youtubeViews": 548038538,
       "youtubeSubs": 25500,
       "youtubeBoost": 0.1232,
       "chartPositions": null,
@@ -2414,8 +2414,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5eb22d7d6f8981c7a27bf68a382",
       "fairPrice": 1.23,
       "price": 1.23,
-      "chg24h": -0.81,
-      "volatility30d": 0.007,
+      "chg24h": 0.0,
+      "volatility30d": 0.008,
       "volume": 1388,
       "youtube": {
         "subscribers": 1810000,
@@ -2447,10 +2447,10 @@
       "volume": 1464,
       "youtube": {
         "subscribers": 1040,
-        "views": 300904453,
+        "views": 300999794,
         "videos": 0
       },
-      "youtubeViews": 300904453,
+      "youtubeViews": 300999794,
       "youtubeSubs": 1040,
       "youtubeBoost": 0.1115,
       "chartPositions": null,
@@ -2475,10 +2475,10 @@
       "volume": 6904,
       "youtube": {
         "subscribers": 14000,
-        "views": 6219805397,
+        "views": 6220886297,
         "videos": 0
       },
-      "youtubeViews": 6219805397,
+      "youtubeViews": 6220886297,
       "youtubeSubs": 14000,
       "youtubeBoost": 0.1707,
       "chartPositions": null,
@@ -2498,8 +2498,8 @@
       "image": "https://i.scdn.co/image/ab6761610000e5ebb99cacf8acd5378206767261",
       "fairPrice": 3.09,
       "price": 3.09,
-      "chg24h": -0.64,
-      "volatility30d": 0.017,
+      "chg24h": -0.32,
+      "volatility30d": 0.016,
       "volume": 4750,
       "youtube": {
         "subscribers": 19100000,
@@ -2527,7 +2527,7 @@
       "fairPrice": 1.63,
       "price": 1.62,
       "chg24h": 0.0,
-      "volatility30d": 0.008,
+      "volatility30d": 0.009,
       "volume": 1881,
       "youtube": {
         "subscribers": 4740000,
@@ -2555,7 +2555,7 @@
       "fairPrice": 2.36,
       "price": 2.35,
       "chg24h": 0.0,
-      "volatility30d": 0.007,
+      "volatility30d": 0.008,
       "volume": 3621,
       "youtube": {
         "subscribers": 9590000,
@@ -2643,12 +2643,12 @@
       "volume": 799,
       "youtube": {
         "subscribers": 235,
-        "views": 83340187,
+        "views": 83494257,
         "videos": 0
       },
-      "youtubeViews": 83340187,
+      "youtubeViews": 83494257,
       "youtubeSubs": 235,
-      "youtubeBoost": 0.0864,
+      "youtubeBoost": 0.0865,
       "chartPositions": null,
       "chartBoost": 0.0,
       "popularityBoost": 0.096
@@ -2667,15 +2667,15 @@
       "fairPrice": 1.19,
       "price": 1.19,
       "chg24h": 0.0,
-      "volatility30d": 0.01,
+      "volatility30d": 0.009,
       "volume": 1425,
       "youtube": {
-        "subscribers": 1930,
-        "views": 541062437,
+        "subscribers": 1940,
+        "views": 541303184,
         "videos": 0
       },
-      "youtubeViews": 541062437,
-      "youtubeSubs": 1930,
+      "youtubeViews": 541303184,
+      "youtubeSubs": 1940,
       "youtubeBoost": 0.123,
       "chartPositions": null,
       "chartBoost": 0.0,
@@ -2839,10 +2839,10 @@
       "volume": 974,
       "youtube": {
         "subscribers": 458,
-        "views": 207061327,
+        "views": 207117689,
         "videos": 0
       },
-      "youtubeViews": 207061327,
+      "youtubeViews": 207117689,
       "youtubeSubs": 458,
       "youtubeBoost": 0.1042,
       "chartPositions": null,
@@ -3003,12 +3003,12 @@
       "fairPrice": 0.57,
       "price": 0.57,
       "chg24h": 0.0,
-      "volatility30d": 0.004,
+      "volatility30d": 0.005,
       "volume": 3060,
       "youtube": {
         "subscribers": 19600000,
         "views": 9721484425,
-        "videos": 2627
+        "videos": 2628
       },
       "youtubeViews": 9721484425,
       "youtubeSubs": 19600000,
@@ -3091,10 +3091,10 @@
       "volume": 1019,
       "youtube": {
         "subscribers": 502,
-        "views": 333898318,
+        "views": 334100100,
         "videos": 0
       },
-      "youtubeViews": 333898318,
+      "youtubeViews": 334100100,
       "youtubeSubs": 502,
       "youtubeBoost": 0.1136,
       "chartPositions": null,
